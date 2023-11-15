@@ -12,3 +12,4 @@
     - [Traefik]()
     - [Crowdsec]()
     - [Authelia]()
+- [Glosario](https://github.com/Los-Externalistas/wiki/wiki/Glosario)
