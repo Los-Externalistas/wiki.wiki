@@ -1,3 +1,3 @@
 | Término       | Definición |
 | :-----------: | ---------- |
-| demo          | este sería el formato del glosario |
+| Docker        | Software de virtualización por contenenedores |
