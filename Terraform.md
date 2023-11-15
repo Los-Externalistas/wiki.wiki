@@ -16,7 +16,7 @@ sudo apt update && sudo apt install terraform
 Para instalarlo en windows es algo más complejo; seguir los pasos de la documentación oficial que se adjunta.
 https://developer.hashicorp.com/terraform/install?product_intent=terraform
 
-#Providers
+# Providers
 
 Terraform utiliza proveedores para poder ejecutar sus servicios. Para poder ver estos proveedores se consulta la documentación oficial de Terraform ya que cada proveedor utiliza sentencias distintas.
 
@@ -39,7 +39,7 @@ provider "azurerm" {
 
 ```
 
-#Primeros pasos
+# Primeros pasos
 
 Una vez están listos los proveedores lo siguiente es empezar a levantar los recursos que queremos tener. Para ellos adjunto codigo con ciertos recursos que usamos.
 Igualmente toda la documentacion y codigo más especifico se encuentra en el sitio oficial de terraform
