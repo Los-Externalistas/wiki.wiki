@@ -34,7 +34,7 @@ terraform {
 }
 
 provider "azurerm" {
-  default{}
+  feautures{}
 }
 
 ```
