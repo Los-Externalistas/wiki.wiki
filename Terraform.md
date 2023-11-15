@@ -15,3 +15,26 @@ sudo apt update && sudo apt install terraform
 
 Para instalarlo en windows es algo más complejo; seguir los pasos de la documentación oficial que se adjunta.
 https://developer.hashicorp.com/terraform/install?product_intent=terraform
+
+#Providers
+
+Terraform utiliza proveedores para poder ejecutar sus servicios. Para poder ver estos proveedores se consulta la documentación oficial de Terraform ya que cada proveedor utiliza sentencias distintas.
+
+Providers (https://registry.terraform.io/browse/providers)
+
+```sh
+#Proveedor de azure
+terraform {
+  required_providers {
+    azurerm = {
+      source = "hashicorp/azurerm"
+      version = "3.80.0"
+    }
+  }
+}
+
+provider "azurerm" {
+  default{}
+}
+
+```
