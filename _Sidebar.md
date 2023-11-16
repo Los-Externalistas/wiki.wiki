@@ -3,7 +3,7 @@
 - [Kubernetes](https://github.com/Los-Externalistas/wiki/wiki/Kubernetes)
 - [Terraform](https://github.com/Los-Externalistas/wiki/wiki/Terraform)
 - [DNS](https://github.com/Los-Externalistas/wiki/wiki/DNS)
-- [CI\CD](https://github.com/Los-Externalistas/wiki/wiki/CI%5CCD)
+- [CICD](https://github.com/Los-Externalistas/wiki/wiki/CICD)
     - [ArgoCD]()
 - [Monitoring](https://github.com/Los-Externalistas/wiki/wiki/Monitoring)
     - [Grafana]()
