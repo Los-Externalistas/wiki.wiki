@@ -40,6 +40,26 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 sudo docker run hello-world
 ```
 
+## Administrar docker como un usuario sin privilegios root.
+
+- Crear el grupo `docker`
+
+```sh
+sudo groupadd docker
+```
+
+- Añade tu usuario al grupo
+
+```sh
+sudo usermod -aG docker $USER
+```
+
+- Aplica los cambios a la sesión actual.
+
+```sh
+newgrp docker
+```
+
 ## Recursos
 
 [Especificaciones de docker compose ](https://docs.docker.com/compose/compose-file/06-networks/)
