@@ -24,3 +24,11 @@ sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
 ```
 
 No mostrara mensajes de comprobación ni nada por pantalla
+
+### Paso 3
+
+Comprobamos que se instalo correctamente ejecutando el siguiente comando
+
+```
+kubectl version --client
+```
