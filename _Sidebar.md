@@ -2,6 +2,7 @@
 - [Docker](https://github.com/Los-Externalistas/wiki/wiki/Docker)
 - [Kubernetes](https://github.com/Los-Externalistas/wiki/wiki/Kubernetes)
     - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion)
+    - [Estructura]()
 - [Terraform](https://github.com/Los-Externalistas/wiki/wiki/Terraform)
 - [DNS](https://github.com/Los-Externalistas/wiki/wiki/DNS)
 - [CICD](https://github.com/Los-Externalistas/wiki/wiki/CICD)
