@@ -48,4 +48,41 @@ curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-
 sudo install minikube-linux-amd64 /usr/local/bin/minikube
 ```
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/77218da4-3de5-48be-a40b-2f8992a89e4b/669ff097-a115-48a7-89c0-96403892bd65/Untitled.png)
+Una vez instalado, ejecutaremos el siguiente comando
+
+```bash
+minikube start
+```
+
+Deberá mostrar el siguiente mensaje al final para verificar que todo esta correcto
+
+Una vez muestra este mensaje, ejecutaremos los siguientes comandos:
+
+```bash
+kubectl get po -A
+```
+
+Verificando que todos los servicios están funcionando, levantaremos el clúster
+
+Abriremos el puerto 8080
+
+```bash
+kubectl create deployment hello-minikube --image=kicbase/echo-server:1.0
+kubectl expose deployment hello-minikube --type=NodePort --port=8080
+```
+
+Ahora verificaremos que el contenedor está corriendo
+
+```bash
+kubectl get services hello-minikube
+```
+
+Ejecutaremos el servicio
+
+```
+minikube service hello-minikube
+```
+
+Si todo funciona debería redirigirnos a una página web
+
+Una vez hecho eso, el servicio estará configurado para poder levantar servicios en el clúster
