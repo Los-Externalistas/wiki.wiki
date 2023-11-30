@@ -145,3 +145,4 @@ resource "azurerm_linux_virtual_machine" "example" {
   }
 }
 ```
+https://piotrminkowski.com/2022/06/28/manage-kubernetes-cluster-with-terraform-and-argo-cd/
