@@ -10,18 +10,18 @@ kind: ReplicaSet
 metadata:
   name: mi-replicaset
 spec:
-  replicas: 3
+ replicas: 3
   selector:
-    matchLabels:
-      app: mi-aplicacion
-  template:
-    metadata:
-      labels:
-        app: mi-aplicacion
-    spec:
-      containers:
-      - name: mi-contenedor
-        image: imagen-de-contenedor:version
+   matchLabels:
+    app: mi-aplicacion
+template:
+ metadata:
+  labels:
+   app: mi-aplicacion
+  spec:
+   containers:
+   - name: mi-contenedor
+     image: imagen-de-contenedor:version
 ```
 
 ```yaml
