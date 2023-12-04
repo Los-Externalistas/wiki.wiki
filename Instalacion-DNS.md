@@ -22,6 +22,10 @@ Edita el archivo de configuración para definir tus zonas (dominios).
 
 Aquí hay un ejemplo de cómo se ve una entrada de zona en named.conf:
 
+    zone "tudominio.com" {
+        type master;
+        file "/etc/bind/zones/tudominio.com.db";
+    };
 
 **Paso 4: Crear archivos de zona**
 
