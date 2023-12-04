@@ -3,7 +3,7 @@
     - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-Docker)
     - [Docker Hub](https://github.com/Los-Externalistas/wiki/wiki/Docker-Hub-Docker)
     - [Docker Swarm](https://github.com/Los-Externalistas/wiki/wiki/Docker-Swarm-Docker)
--[DockerSwarm o Kubernetes](https://github.com/Los-Externalistas/wiki/wiki/Diferencia)
+- [DockerSwarm o Kubernetes](https://github.com/Los-Externalistas/wiki/wiki/Diferencia)
 - [Kubernetes](https://github.com/Los-Externalistas/wiki/wiki/Kubernetes)
     - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion)
     - [Estructura](https://github.com/Los-Externalistas/wiki/wiki/Estructura)
