@@ -2,7 +2,7 @@
 - [Docker](https://github.com/Los-Externalistas/wiki/wiki/Docker)
     - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-Docker)
 - [Kubernetes](https://github.com/Los-Externalistas/wiki/wiki/Kubernetes)
-    - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-Kubernetes)
+    - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion)
     - [Estructura](https://github.com/Los-Externalistas/wiki/wiki/Estructura)
     - [Controladores](https://github.com/Los-Externalistas/wiki/wiki/Controladores)
     - [Networking y Servicios](https://github.com/Los-Externalistas/wiki/wiki/Networking-Y-Servicios)
