@@ -75,3 +75,66 @@ Grapes:
 En este ejemplo definimos un diccionario de datos, un diccionario es un conjunto de propiedades agrupadas bajo un elemento. Se debe tener en cuenta los espacios y tabulaciones que se realizan en este ejemplo.
 
 Los espacios son importantes, en el código anterior las propiedades del plátano están las 3 agrupadas de manera que indica que son 3 propiedades del plátano. Si se metiera un espacio,  por ejemplo, en grasas y carbohidratos, estos pasarían a ser propiedades de las calorías, y eso no tiene mucho sentido y daría un error.
+
+## Creación de nuestro fichero YAML
+Una vez visto lo que es un fichero YAML, pasemos a ver como podemos crear estos ficheros en el entorno de kubernetes.
+
+Kubernetes utiliza ficheros YAML como entradas para la creación de objetos como POD, réplicas, servicios de implementación, etc. Todos estos siguen una estructura similar. 
+
+El archivo de definición de kubernetes siempre contiene 4 campos de nivel superior. Estos campos son obligatorios.
+
+```yaml
+apiVersion:
+kind:
+metadata:
+
+spec: 
+
+```
+
+Valores que puede obtener el apiVersion
+
+```yaml
+apiversion: #v1 = POD // v1 = Service // apps/v1 = ReplicaSet // apps/v1 = Deployment
+```
+
+Valores que puede tener el Kind:
+
+```yaml
+kind: # POD // Service // RepliaSet // Deployment
+```
+
+El metadata contiene todo lo que quieres levantar dentro de tu clúster
+
+```yaml
+metadata: 
+	name: myapp-pod
+	labels: 
+			app: myapp
+			type: front-end
+```
+
+Habiendo diferencia entre los dos recursos anteriores que estos datos van agrupados en un diccionario y los otros eran un “string”.
+
+El último valor, el spec, varia un entorno a lo que vayamos a montar en kubernetes. Este valor, manda información adicional a Kubernetes, siendo diferente por cada objeto que vayamos a crear.
+
+```yaml
+spec: 
+	containers:
+		- name: ngnix-container
+			image: nginx
+```
+
+Estos valores se especifican en un array ya que es un listado de acciones que queremos que kubernetes lleve a cabo.
+
+Una vez el archivo esta creado ejecutamos el siguiente comando:
+
+```bash
+kubectl create -f pod-definition.yml
+```
+
+Para ver información detallada del POD creado ejecuta el comando:
+
+```bash
+kubectl describe pod myapp-pod
+```
