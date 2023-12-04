@@ -25,7 +25,7 @@ Docker Hub es un servicio en la nube proporcionado por Docker que permite a los 
 
 4. **Limitaciones en la construcción automatizada:** Las características de construcción automática pueden tener limitaciones en comparación con soluciones más avanzadas, y algunos usuarios prefieren sistemas de construcción más personalizados.
 
-5.** Problemas de rendimiento:** En ocasiones, Docker Hub puede experimentar problemas de rendimiento debido a la carga del servidor o interrupciones en el servicio, lo que puede afectar la disponibilidad de imágenes.
+5. **Problemas de rendimiento:** En ocasiones, Docker Hub puede experimentar problemas de rendimiento debido a la carga del servidor o interrupciones en el servicio, lo que puede afectar la disponibilidad de imágenes.
 
 6. **Privacidad:** Aunque se pueden almacenar imágenes privadas en Docker Hub, algunas organizaciones pueden tener preocupaciones sobre la privacidad y la seguridad al confiar en un servicio en la nube de terceros para sus imágenes sensibles.
 
