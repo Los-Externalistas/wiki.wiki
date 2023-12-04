@@ -62,14 +62,14 @@ En este ejemplo se define una lista de valores (array). Enumeramos frutas y verd
 
 ```yaml
 Banana: 
-	Calories: 105
-	Fat: 0.4 g
-	Carbs: 27 g
+ Calories: 105
+ Fat: 0.4 g
+ Carbs: 27 g
 
 Grapes:
-	Calories: 62
-	Fat: 0.3 g
-	Carbs: 16 g
+ Calories: 62
+ Fat: 0.3 g
+ Carbs: 16 g
 ```
 
 En este ejemplo definimos un diccionario de datos, un diccionario es un conjunto de propiedades agrupadas bajo un elemento. Se debe tener en cuenta los espacios y tabulaciones que se realizan en este ejemplo.
