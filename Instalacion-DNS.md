@@ -8,6 +8,7 @@ sudo apt-get install bind9
 
 # Para distribuciones basadas en Red Hat (como CentOS):
 sudo yum install bind
+
 Paso 2: Configurar BIND
 
 El archivo de configuración principal de BIND es named.conf. Puedes encontrarlo en diferentes ubicaciones según tu distribución. Un ejemplo común es /etc/named.conf.
