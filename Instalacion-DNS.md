@@ -11,11 +11,14 @@ sudo yum install bind
 
 **Paso 2:** Configurar BIND
 
-El archivo de configuración principal de BIND es named.conf. Puedes encontrarlo en diferentes ubicaciones según tu distribución. Un ejemplo común es /etc/named.conf.
+El archivo de configuración principal de BIND es named.conf. 
+Puedes encontrarlo en diferentes ubicaciones según tu distribución. 
+Un ejemplo común es /etc/named.conf.
 
 **Paso 3:** Configurar zonas
 
-Edita el archivo de configuración para definir tus zonas (dominios). Aquí hay un ejemplo de cómo se ve una entrada de zona en named.conf:
+Edita el archivo de configuración para definir tus zonas (dominios). 
+Aquí hay un ejemplo de cómo se ve una entrada de zona en named.conf:
 
 plaintext
 Copy code
@@ -23,6 +26,7 @@ zone "tudominio.com" {
     type master;
     file "/etc/bind/zones/tudominio.com.db";
 };
+
 **Paso 4:** Crear archivos de zona
 
 Crea archivos de zona para tus dominios. Aquí hay un ejemplo (/etc/bind/zones/tudominio.com.db):
