@@ -2,7 +2,8 @@ Docker Swarm y Kubernetes son dos herramientas populares para orquestar contened
 
 1. **Complejidad y Curva de Aprendizaje:**
 
-Docker Swarm: Es conocido por su simplicidad y facilidad de uso. Es fácil de configurar y entender, lo que lo hace adecuado para aplicaciones más simples y entornos donde se necesita una solución rápida.
+    Docker Swarm: Es conocido por su simplicidad y facilidad de uso. Es fácil de configurar y entender, lo que lo hace adecuado para aplicaciones más 
+    simples y entornos donde se necesita una solución rápida.
 
 Kubernetes: Ofrece una funcionalidad más avanzada pero también es más complejo. La curva de aprendizaje es más pronunciada, ya que proporciona más características y abstracciones para manejar casos de uso más complejos.
 
