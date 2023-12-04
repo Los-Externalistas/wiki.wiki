@@ -21,30 +21,12 @@ Un ejemplo común es /etc/named.conf.
 Edita el archivo de configuración para definir tus zonas (dominios). 
 Aquí hay un ejemplo de cómo se ve una entrada de zona en named.conf:
 
-zone "tudominio.com" 
-{
-        type master;
-
-        file "/etc/bind/zones/tudominio.com.db";
-
-};
 
 **Paso 4:** Crear archivos de zona
 
 Crea archivos de zona para tus dominios. Aquí hay un ejemplo:
 (/etc/bind/zones/tudominio.com.db):
 
-$TTL    86400
-@       IN      SOA     ns1.tudominio.com. admin.tudominio.com. (
-                      2017010101 ; Serial
-                      7200       ; Refresh
-                      900        ; Retry
-                      1209600    ; Expire
-                      86400 )     ; Minimum
-
-@       IN      NS      ns1.tudominio.com.
-@       IN      A       192.168.1.1
-www     IN      A       192.168.1.2
 
 **Paso 5:** Reiniciar el servicio
 
