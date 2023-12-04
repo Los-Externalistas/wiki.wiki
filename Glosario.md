@@ -38,3 +38,20 @@
 |Métrica | Una medida cuantitativa utilizada para evaluar el rendimiento y el estado de un sistema, como la CPU, la memoria, el tráfico de red, etc.|
 |Registro (Logging) | La práctica de recopilar y almacenar registros de eventos y actividades en un sistema.|
 |Agente de Monitoreo | Un programa que recopila y envía datos de monitoreo a una plataforma centralizada.|
+|SLA (Acuerdo de Nivel de Servicio) | Un acuerdo formal entre un proveedor de servicios y el cliente que define los niveles de servicio esperados, incluyendo tiempos de respuesta, tiempos de resolución, disponibilidad, etc.|
+|OLA (Acuerdo de Nivel Operativo) | Un acuerdo interno dentro de una organización que respalda el SLA, estableciendo compromisos y responsabilidades entre equipos internos.|
+|ITSM (Gestión de Servicios de Tecnologías de la Información) | Un enfoque para diseñar, entregar y gestionar servicios de TI de manera eficiente, centrado en las necesidades del negocio.|
+|Incidente | Un evento no planificado que interrumpe o reduce la calidad de un servicio y requiere una respuesta.|
+|Problema | La causa subyacente de uno o más incidentes.|
+|PMO (Oficina de Gestión de Proyectos) | Un departamento o grupo que define y mantiene estándares de gestión de proyectos dentro de una organización.|
+|Metodología Ágil | Un enfoque para el desarrollo de software que se basa en la colaboración, la adaptabilidad y la entrega incremental.|
+|Scrum | Un marco de trabajo ágil para el desarrollo de software que organiza el trabajo en sprints, con roles definidos como Scrum Master y Product Owner.|
+|Ciberseguridad | Prácticas y medidas para proteger sistemas, redes y programas de software contra ataques cibernéticos.|
+|Vulnerabilidad | Una debilidad en un sistema que podría ser explotada por un atacante para comprometer la seguridad.|
+|Parche | Una actualización de software diseñada para corregir vulnerabilidades o mejorar la funcionalidad.|
+|ROI (Retorno de la Inversión) | Una métrica que evalúa la rentabilidad de una inversión.|
+|KPI (Indicador Clave de Rendimiento) | Una medida cuantitativa utilizada para evaluar el rendimiento de un aspecto específico de una empresa.|
+|EBITDA (Ganancias antes de Intereses, Impuestos, Depreciación y Amortización) | Una medida financiera que representa los ingresos operativos de una empresa.|
+|RRHH (Recursos Humanos) | El departamento encargado de la gestión de personal, contratación, desarrollo y administración de recursos humanos.|
+|Onboarding | El proceso de integración de nuevos empleados en la empresa.|
+|Outsourcing | La práctica de subcontratar actividades o funciones a terceros.|
