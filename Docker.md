@@ -20,15 +20,15 @@ En resumen, Docker ofrece numerosas ventajas en términos de portabilidad, aisla
 
 # Desventajas de Docker:
 
-**1. Complejidad inicial:** Para los principiantes, Docker puede parecer complejo al principio. Entender los conceptos de contenedorización y orquestación puede llevar tiempo.
+1. **Complejidad inicial:** Para los principiantes, Docker puede parecer complejo al principio. Entender los conceptos de contenedorización y orquestación puede llevar tiempo.
 
-**2. Consumo de recursos:** Aunque los contenedores son más livianos que las máquinas virtuales, aún consumen recursos adicionales. En entornos con recursos limitados, esto puede ser una consideración importante.
+2. **Consumo de recursos:** Aunque los contenedores son más livianos que las máquinas virtuales, aún consumen recursos adicionales. En entornos con recursos limitados, esto puede ser una consideración importante.
 
-**3. Seguridad:** Aunque Docker proporciona aislamiento a nivel de sistema operativo, es importante configurar correctamente los contenedores para garantizar la seguridad. Malas configuraciones pueden poner en riesgo la seguridad del sistema.
+3. **Seguridad:** Aunque Docker proporciona aislamiento a nivel de sistema operativo, es importante configurar correctamente los contenedores para garantizar la seguridad. Malas configuraciones pueden poner en riesgo la seguridad del sistema.
 
-**4. Persistencia de datos:** Los contenedores están diseñados para ser efímeros, lo que puede hacer que la gestión de datos persistentes sea un desafío. Se deben utilizar volúmenes o montajes de host para gestionar datos de manera más persistente.
+4. **Persistencia de datos:** Los contenedores están diseñados para ser efímeros, lo que puede hacer que la gestión de datos persistentes sea un desafío. Se deben utilizar volúmenes o montajes de host para gestionar datos de manera más persistente.
 
-**5. Orquestación compleja:** En entornos de producción a gran escala, la orquestación de contenedores puede volverse compleja. Herramientas como Kubernetes se utilizan para gestionar la implementación, escalado y monitoreo de contenedores, pero su configuración puede ser desafiante.
+5. **Orquestación compleja:** En entornos de producción a gran escala, la orquestación de contenedores puede volverse compleja. Herramientas como Kubernetes se utilizan para gestionar la implementación, escalado y monitoreo de contenedores, pero su configuración puede ser desafiante.
 
 En resumen, Docker ofrece numerosas ventajas en términos de portabilidad, aislamiento y eficiencia, pero también presenta desafíos, especialmente en lo que respecta a la complejidad inicial y la gestión de la persistencia de datos. Su adopción depende en gran medida de las necesidades específicas del proyecto y la experiencia del equipo de desarrollo.
 
@@ -39,17 +39,17 @@ En Docker, una imagen es un paquete ligero y ejecutable que incluye todo lo nece
 
 Aquí hay algunos conceptos clave relacionados con las imágenes de Docker:
 
-**1. Imagen Base:** Las imágenes de Docker se construyen a menudo sobre una imagen base. Una imagen base es una imagen mínima que proporciona el sistema operativo base y las bibliotecas necesarias para ejecutar una aplicación. Por ejemplo, puedes tener una imagen base de Alpine Linux o de Ubuntu.
+1. **Imagen Base:** Las imágenes de Docker se construyen a menudo sobre una imagen base. Una imagen base es una imagen mínima que proporciona el sistema operativo base y las bibliotecas necesarias para ejecutar una aplicación. Por ejemplo, puedes tener una imagen base de Alpine Linux o de Ubuntu.
 
-**2. Capas:** Las imágenes de Docker están compuestas por capas. Cada instrucción en el Dockerfile (el archivo de configuración utilizado para construir una imagen) agrega una capa adicional a la imagen. Esto permite la reutilización de capas y facilita la distribución eficiente de imágenes.
+2. **Capas:** Las imágenes de Docker están compuestas por capas. Cada instrucción en el Dockerfile (el archivo de configuración utilizado para construir una imagen) agrega una capa adicional a la imagen. Esto permite la reutilización de capas y facilita la distribución eficiente de imágenes.
 
-**3. Dockerfile:** Es un archivo de texto que contiene las instrucciones para construir una imagen de Docker. Incluye comandos para copiar archivos, instalar dependencias, configurar el entorno y más. Al ejecutar el comando docker build con un Dockerfile, Docker construye una imagen utilizando esas instrucciones.
+3. **Dockerfile:** Es un archivo de texto que contiene las instrucciones para construir una imagen de Docker. Incluye comandos para copiar archivos, instalar dependencias, configurar el entorno y más. Al ejecutar el comando docker build con un Dockerfile, Docker construye una imagen utilizando esas instrucciones.
 
-**4. Docker Hub:** Es un repositorio en la nube donde puedes encontrar imágenes de Docker públicas compartidas por la comunidad. Puedes descargar y utilizar estas imágenes como base para tus propias aplicaciones.
+4. **Docker Hub:** Es un repositorio en la nube donde puedes encontrar imágenes de Docker públicas compartidas por la comunidad. Puedes descargar y utilizar estas imágenes como base para tus propias aplicaciones.
 
-**5. Registro de Imágenes:** Además de Docker Hub, puedes tener tu propio registro de imágenes (como Docker Trusted Registry o cualquier otro compatible) para almacenar y gestionar imágenes de Docker dentro de tu entorno privado.
+5. **Registro de Imágenes:** Además de Docker Hub, puedes tener tu propio registro de imágenes (como Docker Trusted Registry o cualquier otro compatible) para almacenar y gestionar imágenes de Docker dentro de tu entorno privado.
 
-**6. Contenedores:** Los contenedores Docker son instancias en ejecución de imágenes. Cuando ejecutas un contenedor, estás tomando una instancia específica de una imagen y ejecutando una aplicación en un entorno aislado.
+6. **Contenedores:** Los contenedores Docker son instancias en ejecución de imágenes. Cuando ejecutas un contenedor, estás tomando una instancia específica de una imagen y ejecutando una aplicación en un entorno aislado.
 
 El uso de imágenes de Docker proporciona consistencia y portabilidad en el desarrollo y despliegue de aplicaciones, ya que garantizan que el entorno de ejecución sea el mismo en cualquier lugar donde se ejecute Docker. Además, la capacidad de compartir imágenes facilita la colaboración y la distribución de software.
 
