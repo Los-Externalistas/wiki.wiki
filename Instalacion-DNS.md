@@ -18,7 +18,8 @@
 
 **Paso 3: Configurar zonas**
 
-Edita el archivo de configuración para definir tus zonas (dominios). 
+Edita el archivo de configuración para definir tus zonas (dominios).
+
 Aquí hay un ejemplo de cómo se ve una entrada de zona en named.conf:
 
 
