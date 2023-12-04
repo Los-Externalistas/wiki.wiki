@@ -1,7 +1,6 @@
 # Instalación de DNS en Linux (utilizando BIND como ejemplo):
 **Paso 1:** Instalar BIND (Berkeley Internet Name Domain)
-bash
-Copy code
+
 # Para distribuciones basadas en Debian (como Ubuntu):
 sudo apt-get update
 sudo apt-get install bind9
