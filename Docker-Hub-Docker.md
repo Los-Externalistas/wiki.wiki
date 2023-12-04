@@ -1,7 +1,7 @@
 # ¿Qué es Docker Hub?
 Docker Hub es un servicio en la nube proporcionado por Docker que permite a los desarrolladores compartir, almacenar y gestionar imágenes de contenedores Docker. Aquí tienes algunas ventajas y desventajas de utilizar Docker Hub:
 
-Ventajas:
+# Ventajas de Docker Hub:
 
 1. **Acceso a un amplio repositorio:** Docker Hub es la biblioteca central de imágenes de contenedores Docker. Ofrece acceso a un extenso repositorio público de imágenes listas para usar.
 
@@ -15,7 +15,7 @@ Ventajas:
 
 6. **Integración con herramientas de orquestación:** Funciona bien con herramientas de orquestación de contenedores como Kubernetes y Docker Swarm.
 
-Desventajas:
+# Desventajas de Docker Hub:
 
 1. **Limitaciones en el almacenamiento gratuito:** Docker Hub ofrece almacenamiento gratuito limitado para imágenes privadas. Para un almacenamiento más grande, es necesario suscribirse a un plan de pago.
 
