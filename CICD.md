@@ -37,7 +37,7 @@ Antes de crear un flujo de trabajo de CI/CD, es preciso saber cómo se va a estr
 ¿Cuál es su estrategia de ramificación?
 ¿Quién puede insertar código en producción? ¿Hay un rol de administrador de versión?
 El enfoque del repositorio único cada vez tiene más adeptos, pero ambos métodos tienen sus ventajas y desventajas.
-**Ventajas;**
+## **Ventajas;**
 Un repositorio: Uso compartido de código
 Mayor facilidad para estandarizar el código y las herramientas
 Mayor facilidad para refactorizar el código
