@@ -3,6 +3,7 @@
 - [Kubernetes](https://github.com/Los-Externalistas/wiki/wiki/Kubernetes)
     - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion)
     - [Estructura](https://github.com/Los-Externalistas/wiki/wiki/Estructura)
+    - [Controladores](https://github.com/Los-Externalistas/wiki/wiki/Controladores)
 - [Terraform](https://github.com/Los-Externalistas/wiki/wiki/Terraform)
 - [DNS](https://github.com/Los-Externalistas/wiki/wiki/DNS)
 - [CICD](https://github.com/Los-Externalistas/wiki/wiki/CICD)
