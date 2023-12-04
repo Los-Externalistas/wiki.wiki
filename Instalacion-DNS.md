@@ -12,9 +12,9 @@
 
 **Paso 2: Configurar BIND**
 
-El archivo de configuración principal de BIND es named.conf. 
-Puedes encontrarlo en diferentes ubicaciones según tu distribución. 
-Un ejemplo común es /etc/named.conf.
+    El archivo de configuración principal de BIND es named.conf. 
+    Puedes encontrarlo en diferentes ubicaciones según tu distribución. 
+    Un ejemplo común es /etc/named.conf.
 
 **Paso 3: Configurar zonas**
 
