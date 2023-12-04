@@ -3,15 +3,15 @@ La automatización se refiere al proceso de realizar tareas o procesos de forma 
 
 Algunos aspectos clave de la automatización incluyen:
 
-Eficiencia: La automatización busca mejorar la eficiencia al reducir o eliminar la intervención humana en tareas repetitivas o laboriosas. Esto permite liberar tiempo y recursos para tareas más creativas y estratégicas.
+1. **Eficiencia:** La automatización busca mejorar la eficiencia al reducir o eliminar la intervención humana en tareas repetitivas o laboriosas. Esto permite liberar tiempo y recursos para tareas más creativas y estratégicas.
 
-Precisión: Los sistemas automatizados tienden a ser consistentes y precisos en la ejecución de tareas. Esto puede reducir errores humanos y mejorar la calidad del trabajo.
+2. **Precisión:** Los sistemas automatizados tienden a ser consistentes y precisos en la ejecución de tareas. Esto puede reducir errores humanos y mejorar la calidad del trabajo.
 
-Velocidad: La automatización puede realizar tareas a una velocidad mucho mayor que los seres humanos, acelerando procesos y mejorando los tiempos de entrega.
+3. **Velocidad:** La automatización puede realizar tareas a una velocidad mucho mayor que los seres humanos, acelerando procesos y mejorando los tiempos de entrega.
 
-Reducción de Costos: En muchos casos, la automatización puede reducir costos operativos al optimizar procesos y minimizar la necesidad de intervención humana en tareas rutinarias.
+4. **Reducción de Costos:** En muchos casos, la automatización puede reducir costos operativos al optimizar procesos y minimizar la necesidad de intervención humana en tareas rutinarias.
 
-Escalabilidad: Los sistemas automatizados a menudo son escalables, lo que significa que pueden manejar un volumen creciente de trabajo sin un aumento proporcional en la intervención humana.
+5. **Escalabilidad:** Los sistemas automatizados a menudo son escalables, lo que significa que pueden manejar un volumen creciente de trabajo sin un aumento proporcional en la intervención humana.
 
 Ejemplos de automatización incluyen la automatización de procesos de manufactura en fábricas, la automatización de procesos de negocios mediante software empresarial, la automatización de tareas de TI a través de scripts y herramientas, la automatización en la nube para aprovisionar recursos, y mucho más.
 
