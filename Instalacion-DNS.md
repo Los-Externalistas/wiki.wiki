@@ -3,6 +3,7 @@
 
 ### Para distribuciones basadas en Debian (como Ubuntu):
 sudo apt-get update
+
 sudo apt-get install bind9
 
 ###  Para distribuciones basadas en Red Hat (como CentOS):
