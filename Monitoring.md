@@ -6,25 +6,37 @@ En el contexto de tecnología, sistemas informáticos o redes, la monitorizació
 
 La monitorización puede llevarse a cabo mediante el uso de herramientas y software especializado que recopilan datos en tiempo real y generan informes o alertas cuando se detectan condiciones anómalas. Esta práctica es crucial en entornos empresariales y de tecnología para garantizar la disponibilidad, la eficiencia y la seguridad de los sistemas. 
 # Ventajas y desventajas del monitoreo
+
 Ventajas del Monitoreo en Informática:
-Detección Temprana de Problemas: Permite identificar problemas antes de que afecten gravemente el rendimiento o la disponibilidad del sistema.
+
+-Detección Temprana de Problemas: Permite identificar problemas antes de que afecten gravemente el rendimiento o la disponibilidad del sistema.
 Explicación: El monitoreo continuo ayuda a detectar anomalías, errores o degradaciones del rendimiento en sus primeras etapas, permitiendo una intervención rápida y eficiente.
-Optimización de Recursos: Permite identificar y corregir ineficiencias en el uso de recursos.
+
+-Optimización de Recursos: Permite identificar y corregir ineficiencias en el uso de recursos.
 Explicación: El monitoreo ayuda a entender cómo se están utilizando los recursos, lo que permite ajustar la capacidad y optimizar la eficiencia operativa.
-Mejora de la Disponibilidad del Sistema: Contribuye a garantizar la disponibilidad continua de sistemas críticos.
+
+-Mejora de la Disponibilidad del Sistema: Contribuye a garantizar la disponibilidad continua de sistemas críticos.
 Explicación: Al detectar problemas de manera proactiva, el monitoreo ayuda a prevenir interrupciones no planificadas y reduce el tiempo de inactividad.
-Toma de Decisiones Informada: Proporciona datos en tiempo real para la toma de decisiones informada.
+
+-Toma de Decisiones Informada: Proporciona datos en tiempo real para la toma de decisiones informada.
 Explicación: Los datos recopilados permiten entender el estado actual del sistema, lo que facilita la toma de decisiones fundamentadas en lugar de depender solo de suposiciones.
-Cumplimiento de SLA (Acuerdos de Nivel de Servicio): Ayuda a cumplir con los acuerdos de nivel de servicio y las expectativas del usuario.
+
+-Cumplimiento de SLA (Acuerdos de Nivel de Servicio): Ayuda a cumplir con los acuerdos de nivel de servicio y las expectativas del usuario.
 Explicación: El monitoreo permite mantener y demostrar el cumplimiento de los niveles de servicio acordados con los usuarios o clientes.
+
 Desventajas del Monitoreo en Informática:
-Complejidad de Implementación: Puede requerir una configuración inicial y mantenimiento complejos.
+
+-Complejidad de Implementación: Puede requerir una configuración inicial y mantenimiento complejos.
 Explicación: La implementación de sistemas de monitoreo a veces puede ser complicada, especialmente en entornos complejos, lo que puede generar costos adicionales.
-Falsos Positivos y Negativos: Puede generar alertas incorrectas o no detectar problemas reales.
+
+-Falsos Positivos y Negativos: Puede generar alertas incorrectas o no detectar problemas reales.
 Explicación: A veces, las alertas generadas por el monitoreo pueden ser falsas (falsos positivos) o no detectar problemas genuinos (falsos negativos), lo que puede llevar a acciones innecesarias o a no abordar problemas reales.
-Costos Asociados: Puede implicar costos significativos en términos de hardware, software y recursos humanos.
+
+-Costos Asociados: Puede implicar costos significativos en términos de hardware, software y recursos humanos.
 Explicación: La implementación y el mantenimiento de sistemas de monitoreo pueden generar costos, especialmente en entornos de gran escala.
-Necesidad de Personal Especializado: Puede requerir personal capacitado para configurar y mantener adecuadamente las herramientas de monitoreo.
+
+-Necesidad de Personal Especializado: Puede requerir personal capacitado para configurar y mantener adecuadamente las herramientas de monitoreo.
 Explicación: La gestión efectiva del monitoreo a menudo requiere conocimientos especializados, lo que puede aumentar los requisitos de personal y costos asociados.
-Posible Sobrecarga de Información: Existe el riesgo de generar demasiada información, lo que puede abrumar a los equipos.
+
+-Posible Sobrecarga de Información: Existe el riesgo de generar demasiada información, lo que puede abrumar a los equipos.
 Explicación: La abundancia de datos generados por el monitoreo puede dificultar la identificación de problemas críticos y la toma de decisiones efectiva.
