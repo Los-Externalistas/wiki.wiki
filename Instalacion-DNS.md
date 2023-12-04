@@ -43,17 +43,21 @@ Abre el "Administrador del servidor" desde el "Panel de control".
 Selecciona "Administrar" en la parte superior derecha y elige "Agregar roles y características".
 Selecciona "Servidor DNS" en la lista de roles.
 
+
 **Paso 2: Configurar el servidor DNS**
 
 Después de instalar el rol, abre "DNS Manager".
 Configura las zonas de búsqueda directa e inversa según tus necesidades.
 
+
 **Paso 3: Crear registros**
 
 Dentro de "DNS Manager", puedes crear nuevos registros A, CNAME, MX, etc., según tus necesidades.
 
+
 **Paso 4: Reiniciar el servicio (si es necesario)**
 
 En la mayoría de los casos, no es necesario reiniciar el servicio DNS en Windows después de realizar cambios.
+
 
 Recuerda que estas son instrucciones generales y pueden variar según la versión específica de tu sistema operativo. Asegúrate de consultar la documentación oficial correspondiente a tu distribución de Linux o a la versión de Windows Server que estás utilizando.
