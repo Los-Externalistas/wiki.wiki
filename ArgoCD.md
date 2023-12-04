@@ -9,13 +9,16 @@ Esta herramienta es reconocida por su funcionamiento como controlador o administ
 También es importante destacar que Argo CD trabaja con las etapas más recientes del proceso de GitOps, lo que permite asegurar que las configuraciones más novedosas se implementan de forma adecuada en el clúster de Kubernetes.
 
 # Ventajas y Desventajas
+## Ventajas
 Como sabes, una de las ventajas de usar Argo CD frente a otros operadores para GitOps es que este tiene una gestión visual de todo lo que se despliega en tus clústeres a través de él. Por defecto, este viene configurado con un único usuario admin, pero es posible integrarlo con diferentes proveedores de identidad y delegar en estos el inicio de sesión. Es por ello que es posible usar Azure Active Directory para este cometido y mapear tus grupos de seguridad a los permisos que consideres oportuno de Argo CD. En este artículo te cuento cómo hacerlo.
+## Desventajas
 Hay que mencionar que no todo es oro en GitOps: el almacenamiento de objetos de tipo Secret en Git supone un problema, puesto que este valor suele codificarse (que no encriptarse) en base64, lo cual resulta muy fácil de descodificar. No obstante, algunas empresas le han dado solución a este problema, como los Sealed Secrets de Bitnami, que encriptan los Secrets para que sean seguros almacenarlos en Git.
 
 # Arquitectura
 ## Descripción arquitectónica
 ### Componentes
-* ** Servidor API**
+
+**Servidor API**
 El servidor API es un servidor gRPC/REST que expone la API consumida por la interfaz de usuario web, la CLI y los sistemas CI/CD. Tiene las siguientes responsabilidades:
 
 * gestión de aplicaciones e informes de estado
