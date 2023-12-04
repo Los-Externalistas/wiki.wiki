@@ -11,7 +11,7 @@ Entrega continua. Los cambios en el código que pasan el proceso de CI se public
 
 Implementación continua. Los cambios de código que pasan los dos pasos anteriores se implementan automáticamente en producción.
 
-#¿Por qué es importante una sólida canalización de CI/CD?
+# ¿Por qué es importante una sólida canalización de CI/CD?
 
 En una aplicación monolítica tradicional, hay una canalización de compilación única cuya salida es el ejecutable de la aplicación. Todo el trabajo de desarrollo se envía a esta canalización. Si se encuentra un error de alta prioridad, debe integrarse, probarse y publicarse una corrección, lo que puede retrasar el lanzamiento de nuevas características. Puede mitigar estos problemas con módulos correctamente factorizados y el uso de ramas de características para minimizar el impacto de los cambios de código. No obstante, a medida que la aplicación se hace más compleja y se van añadiendo más características, el proceso de publicación de un monolito tiende a hacerse más frágil, con lo que tiene más posibilidades de presentar errores.
 
