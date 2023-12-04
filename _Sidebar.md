@@ -16,6 +16,7 @@
     - [ArgoCD]()
 - [Monitoring](https://github.com/Los-Externalistas/wiki/wiki/Monitoring)
     - [Grafana](https://github.com/Los-Externalistas/wiki/wiki/Grafana)
+    - [Instalación] (https://github.com/Los-Externalistas/wiki/wiki/Instalación-Grafana)
     - [Centreon](https://github.com/Los-Externalistas/wiki/wiki/Centreon)
 - [Middleware](https://github.com/Los-Externalistas/wiki/wiki/Middleware)
     - [Traefik]()
