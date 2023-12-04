@@ -13,7 +13,7 @@
 - [Terraform](https://github.com/Los-Externalistas/wiki/wiki/Terraform)
     - [Proveedores](https://github.com/Los-Externalistas/wiki/wiki/Proveedores)
 - [DNS](https://github.com/Los-Externalistas/wiki/wiki/DNS)
-    - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-DNS)
+    - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/DNS/Instalacion-DNS)
 - [CICD](https://github.com/Los-Externalistas/wiki/wiki/CICD)
     - [ArgoCD]()
 - [Monitoring](https://github.com/Los-Externalistas/wiki/wiki/Monitoring)
