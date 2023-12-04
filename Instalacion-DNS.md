@@ -1,5 +1,5 @@
 # Instalación de DNS en Linux (utilizando BIND como ejemplo):
-**Paso 1:** Instalar BIND (Berkeley Internet Name Domain)
+**Paso 1: Instalar BIND (Berkeley Internet Name Domain)**
 
 ### Para distribuciones basadas en Debian (como Ubuntu):
 sudo apt-get update
@@ -10,25 +10,25 @@ sudo apt-get install bind9
 sudo yum install bind
 
 
-**Paso 2:** Configurar BIND
+**Paso 2: Configurar BIND**
 
 El archivo de configuración principal de BIND es named.conf. 
 Puedes encontrarlo en diferentes ubicaciones según tu distribución. 
 Un ejemplo común es /etc/named.conf.
 
-**Paso 3:** Configurar zonas
+**Paso 3: Configurar zonas**
 
 Edita el archivo de configuración para definir tus zonas (dominios). 
 Aquí hay un ejemplo de cómo se ve una entrada de zona en named.conf:
 
 
-**Paso 4:** Crear archivos de zona
+**Paso 4: Crear archivos de zona**
 
 Crea archivos de zona para tus dominios. Aquí hay un ejemplo:
 (/etc/bind/zones/tudominio.com.db):
 
 
-**Paso 5:** Reiniciar el servicio
+**Paso 5: Reiniciar el servicio**
 
 sudo service bind9 restart   # Para distribuciones basadas en Debian/Ubuntu
 sudo systemctl restart named # Para distribuciones basadas en Red Hat/CentOS
