@@ -22,3 +22,56 @@ kubectl describe pod nginx # Muestra una descripcion mas detallada sobre el pod 
 
 kubectl get pods -o wide # Muestra algo mas de informacion de los pods listados
 ```
+
+# ¿Qué es un fichero YAML?
+
+Un archivo YAML (YAML Ain't Markup Language o YAML es un lenguaje de marcado recursivo) es un formato de serialización de datos que es legible por humanos y fácil de escribir. YAML se utiliza comúnmente para configurar y describir la estructura de datos de una manera que sea fácil de entender tanto para humanos como para máquinas.
+
+En el contexto de Kubernetes y otros sistemas de orquestación de contenedores, los archivos YAML son muy utilizados para definir la configuración y los recursos del clúster. Los archivos YAML en Kubernetes se utilizan para describir objetos como pods, servicios, despliegues y otros recursos.
+
+Un fichero YAML puede describir los siguientes valores:
+
+### Key Value Pair
+
+```yaml
+Fruit: Apple
+Vegetable: Carrot
+Liquid: Water
+Meat: Chicker
+```
+
+En este ejemplo se define unas claves y sus valores por separado. Las claves aparecen en rojo y sus valores en blanco
+
+### Array/List
+
+```yaml
+Fruits:
+- Orange
+- Apple
+- Banana
+
+Vegetables:
+- Carrot
+- Fruit
+- Tomato
+```
+
+En este ejemplo se define una lista de valores (array). Enumeramos frutas y verduras y establecemos ciertos valores precedidos de una raya. Esta raya indica que es un elemento del array.
+
+### Dictionary / Map
+
+```yaml
+Banana: 
+	Calories: 105
+	Fat: 0.4 g
+	Carbs: 27 g
+
+Grapes:
+	Calories: 62
+	Fat: 0.3 g
+	Carbs: 16 g
+```
+
+En este ejemplo definimos un diccionario de datos, un diccionario es un conjunto de propiedades agrupadas bajo un elemento. Se debe tener en cuenta los espacios y tabulaciones que se realizan en este ejemplo.
+
+Los espacios son importantes, en el código anterior las propiedades del plátano están las 3 agrupadas de manera que indica que son 3 propiedades del plátano. Si se metiera un espacio,  por ejemplo, en grasas y carbohidratos, estos pasarían a ser propiedades de las calorías, y eso no tiene mucho sentido y daría un error.
