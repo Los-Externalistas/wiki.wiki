@@ -49,8 +49,8 @@ NAME                             READY   STATUS    RESTARTS         AGE
 argocd-server-7765664bc6-wfm9l   1/1     Running   16 (4h52m ago)   5h38m
 
 Para comprobar que todo está funcionando correctamente puedes acceder a la interfaz a través de port forwarding:
-# Get the password (user: admin)
+ Get the password (user: admin)
 kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d
-# Access ArgoCD UI
+Access ArgoCD UI
 kubectl port-forward svc/argocd-server -n argocd 8080:443
 
