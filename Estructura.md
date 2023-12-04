@@ -108,10 +108,10 @@ El metadata contiene todo lo que quieres levantar dentro de tu clúster
 
 ```yaml
 metadata: 
-	name: myapp-pod
-	labels: 
-			app: myapp
-			type: front-end
+ name: myapp-pod
+ labels: 
+  app: myapp
+  type: front-end
 ```
 
 Habiendo diferencia entre los dos recursos anteriores que estos datos van agrupados en un diccionario y los otros eran un “string”.
@@ -120,9 +120,9 @@ El último valor, el spec, varia un entorno a lo que vayamos a montar en kuberne
 
 ```yaml
 spec: 
-	containers:
-		- name: ngnix-container
-			image: nginx
+ containers:
+ - name: ngnix-container
+   image: nginx
 ```
 
 Estos valores se especifican en un array ya que es un listado de acciones que queremos que kubernetes lleve a cabo.
