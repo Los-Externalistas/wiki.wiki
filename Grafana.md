@@ -17,7 +17,7 @@ Principales características de Grafana:
 
 Grafana se ha convertido en una herramienta esencial en el ámbito del monitoreo y análisis de datos gracias a su flexibilidad, facilidad de uso y a la amplia comunidad de usuarios que contribuyen al desarrollo de complementos y características adicionales.
 
-# 
+
 
 
 
