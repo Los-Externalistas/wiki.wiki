@@ -2,12 +2,12 @@
 **Paso 1: Instalar BIND (Berkeley Internet Name Domain)**
 
 ### Para distribuciones basadas en Debian (como Ubuntu):
-sudo apt-get update
+    sudo apt-get update
 
-sudo apt-get install bind9
+    sudo apt-get install bind9
 
 ###  Para distribuciones basadas en Red Hat (como CentOS):
-sudo yum install bind
+    sudo yum install bind
 
 
 **Paso 2: Configurar BIND**
