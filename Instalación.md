@@ -1,0 +1,61 @@
+## Cómo empezar
+
+Para un servidor, lo óptimo es instalar [Docker Engine](https://docs.docker.com/engine/). Los siguientes pasos muestran como instalarlo en Ubuntu:
+
+- Desinstalar versiones anteriores para evitar conflictos
+
+```sh
+for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
+```
+
+- Configurar el repositorio de Docker
+
+```sh
+sudo apt-get update
+sudo apt-get install ca-certificates curl gnupg
+sudo install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+sudo chmod a+r /etc/apt/keyrings/docker.gpg
+
+echo \
+  "deb [arch="$(dpkg --print-architecture)" signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
+  "$(. /etc/os-release && echo "$VERSION_CODENAME")" stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt-get update
+```
+
+- Instalar los paquetes de Docker
+
+```sh
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
+
+- Verifica que todo funciona correctamente
+
+```sh
+sudo docker run hello-world
+```
+
+## Administrar docker como un usuario sin privilegios root.
+
+- Crear el grupo `docker`
+
+```sh
+sudo groupadd docker
+```
+
+- Añade tu usuario al grupo
+
+```sh
+sudo usermod -aG docker $USER
+```
+
+- Aplica los cambios a la sesión actual.
+
+```sh
+newgrp docker
+```
+
+## Recursos
+
+[Especificaciones de docker compose ](https://docs.docker.com/compose/compose-file/06-networks/)
