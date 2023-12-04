@@ -19,6 +19,7 @@ Hay que mencionar que no todo es oro en GitOps: el almacenamiento de objetos de 
 ### Componentes
 
 **Servidor API**
+
 El servidor API es un servidor gRPC/REST que expone la API consumida por la interfaz de usuario web, la CLI y los sistemas CI/CD. Tiene las siguientes responsabilidades:
 
 * gestión de aplicaciones e informes de estado
