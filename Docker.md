@@ -33,6 +33,7 @@ En resumen, Docker ofrece numerosas ventajas en términos de portabilidad, aisla
 En resumen, Docker ofrece numerosas ventajas en términos de portabilidad, aislamiento y eficiencia, pero también presenta desafíos, especialmente en lo que respecta a la complejidad inicial y la gestión de la persistencia de datos. Su adopción depende en gran medida de las necesidades específicas del proyecto y la experiencia del equipo de desarrollo.
 
 #Arquitectura
+
 En Docker, una imagen es un paquete ligero y ejecutable que incluye todo lo necesario para ejecutar una aplicación, incluidos el código, las bibliotecas, las dependencias y otras configuraciones. Puedes pensar en una imagen de Docker como una instantánea del sistema de archivos y configuración de un contenedor.
 
 Aquí hay algunos conceptos clave relacionados con las imágenes de Docker:
