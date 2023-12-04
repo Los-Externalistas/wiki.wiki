@@ -18,6 +18,7 @@
     - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-DNS)
 - [CICD](https://github.com/Los-Externalistas/wiki/wiki/CICD)
     - [ArgoCD](https://github.com/Los-Externalistas/wiki/wiki/ArgoCD)
+    - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-Argo)
 - [Monitoring](https://github.com/Los-Externalistas/wiki/wiki/Monitoring)
     - [Grafana](https://github.com/Los-Externalistas/wiki/wiki/Grafana)
         - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-Grafana)
