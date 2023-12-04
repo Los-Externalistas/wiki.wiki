@@ -22,6 +22,7 @@
     - [Grafana](https://github.com/Los-Externalistas/wiki/wiki/Grafana)
         - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-Grafana)
     - [Centreon](https://github.com/Los-Externalistas/wiki/wiki/Centreon)
+        - [Instalacion](https://github.com/Los-Externalistas/wiki/wiki/Instalacion-Centreon)
 - [Middleware](https://github.com/Los-Externalistas/wiki/wiki/Middleware)
     - [Traefik](https://github.com/Los-Externalistas/wiki/wiki/Traefik)
     - [Crowdsec](https://github.com/Los-Externalistas/wiki/wiki/Crowdsec)
