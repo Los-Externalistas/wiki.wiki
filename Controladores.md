@@ -29,22 +29,22 @@ template:
 apiVersion: v1
 kind: ReplicationController
 metadata:
-	name: myapp-rc
-	labels:
-		app: myapp
-		type: front-end
+ name: myapp-rc
+ labels:
+  app: myapp
+  type: front-end
 spec:
-	template:
-		metadata:
-			name: myapp-pod
-			labels:
-				app: myapp
-				type: front-end
-			spec:
-				containers:
-				- name: nginx-controller
-					image: nginx
-			replicas: 3
+ template:
+  metadata:
+   name: myapp-pod
+   labels:
+    app: myapp
+    type: front-end
+  spec:
+   containers:
+   - name: nginx-controller
+     image: nginx
+replicas: 3
 ```
 
 **Nota**: se diferencia el primer código del segundo en el que el primero busca un conjunto de pods que pueden estar creados o el propio archivo yml te los puede crear. Se utiliza la sentencia “selector” para poder especificar una etiqueta con la que llamar a esos pods y que el controlador se encargue de trabajar con ellos
