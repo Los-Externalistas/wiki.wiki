@@ -45,7 +45,7 @@ En Kubernetes, el tipo de servicio **`NodePort`** es uno de los tipos de servici
         metadata:
           name: mi-servicio-nodeport
         spec:
-        	type: NodePort
+         type: NodePort
           selector:
             app: mi-aplicacion # Aqui se especifican las etiquetas comunes en los pods a configurar
           ports: # Se administran los puertos que se van a usar
