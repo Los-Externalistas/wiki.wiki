@@ -9,7 +9,7 @@ La monitorización puede llevarse a cabo mediante el uso de herramientas y softw
 
 # Ventajas del Monitoreo en Informática:
 
-1.**Detección Temprana de Problemas:** Permite identificar problemas antes de que afecten gravemente el rendimiento o la disponibilidad del sistema.
+1. **Detección Temprana de Problemas:** Permite identificar problemas antes de que afecten gravemente el rendimiento o la disponibilidad del sistema.
 Explicación: El monitoreo continuo ayuda a detectar anomalías, errores o degradaciones del rendimiento en sus primeras etapas, permitiendo una intervención rápida y eficiente.
 
 2. **Optimización de Recursos:** Permite identificar y corregir ineficiencias en el uso de recursos.
