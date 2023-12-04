@@ -20,8 +20,6 @@ Un ejemplo común es /etc/named.conf.
 Edita el archivo de configuración para definir tus zonas (dominios). 
 Aquí hay un ejemplo de cómo se ve una entrada de zona en named.conf:
 
-plaintext
-Copy code
 zone "tudominio.com" {
     type master;
     file "/etc/bind/zones/tudominio.com.db";
@@ -29,10 +27,9 @@ zone "tudominio.com" {
 
 **Paso 4:** Crear archivos de zona
 
-Crea archivos de zona para tus dominios. Aquí hay un ejemplo (/etc/bind/zones/tudominio.com.db):
+Crea archivos de zona para tus dominios. Aquí hay un ejemplo:
+(/etc/bind/zones/tudominio.com.db):
 
-plaintext
-Copy code
 $TTL    86400
 @       IN      SOA     ns1.tudominio.com. admin.tudominio.com. (
                       2017010101 ; Serial
@@ -44,10 +41,9 @@ $TTL    86400
 @       IN      NS      ns1.tudominio.com.
 @       IN      A       192.168.1.1
 www     IN      A       192.168.1.2
+
 **Paso 5:** Reiniciar el servicio
 
-bash
-Copy code
 sudo service bind9 restart   # Para distribuciones basadas en Debian/Ubuntu
 sudo systemctl restart named # Para distribuciones basadas en Red Hat/CentOS
 
