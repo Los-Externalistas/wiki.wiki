@@ -1,0 +1,2 @@
+# Introdución
+Kubernetes es un sistema destacado de gestión de cargas de trabajo y servicios que ofrece diferentes opciones para extender sus funcionalidades, como es el caso de Argo CD, una herramienta enfocada en la integración continua nativa de la plataforma.
