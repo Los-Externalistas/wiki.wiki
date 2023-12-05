@@ -48,8 +48,8 @@ install.yaml
 
 Para acceder a la consola de ArgoCD, usa el usuario admin; como contraseña, inicialmente se establece usando el nombre del pod generado por el Deployment argocd-server.
 
-NAME                             READY   STATUS    RESTARTS         AGE
-argocd-server-7765664bc6-wfm9l   1/1     Running   16 (4h52m ago)   5h38m
+    NAME                             READY   STATUS    RESTARTS         AGE
+    argocd-server-7765664bc6-wfm9l   1/1     Running   16 (4h52m ago)   5h38m
 
 Para comprobar que todo está funcionando correctamente puedes acceder a la interfaz a través de port forwarding:
 
