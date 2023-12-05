@@ -1,6 +1,6 @@
 # Instalación
 # Cómo desplegar ArgoCD
-## intalación atraves del fichero yaml;
+## Instalación através del fichero yaml;
 
 El proyecto ArgoCD ofrece un fichero YAML que incluye todos los elementos necesarios para realizar el despliegue de la aplicación en Argocd.
 
